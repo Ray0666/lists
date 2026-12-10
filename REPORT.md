@@ -1,6 +1,6 @@
 # 分流规则自动构建报告
 
-- **构建时间**：`2026-12-10 15:20:01 UTC`
+- **构建时间**：`2026-12-10 23:47:14 UTC`
 - **规则总数**：`37`（正常写入 `37`，异常熔断保留旧版 `0`，含告警 `0`）
 
 ## 📊 全量规则构建明细
@@ -39,8 +39,8 @@
 | Apple | `Apple/AppleTV` | `non_ip` | ✅ 正常 | 8 | 8 | `v2fly_apple_tv`:8, `quixotic_apple_tv`:8 |
 | Apple | `Apple/AppleCN` | `non_ip` | ✅ 正常 | 252 | 252 | `v2fly_apple_cn`:302, `metacubex_apple_cn`:165, `quixotic_apple_cn`:169 |
 | Apple | `Apple/Apple` | `non_ip` | ✅ 正常 | 1426 | 1426 | `v2fly_apple`:1706, `metacubex_apple`:1671 |
-| Direct | `Direct/ChinaDomain` | `non_ip` | ✅ 正常 | 108644 | 108644 | `loyalsoldier_direct`:108802, `quixotic_cn`:106328, `v2fly_cn`:8689 |
-| Direct | `Direct/ChinaIP` | `ip` | ✅ 正常 | 5402 | 5402 | `loyalsoldier_cncidr`:5402, `metacubex_cn_ip`:5424, `sukka_china_ip`:3864 |
+| Direct | `Direct/ChinaDomain` | `non_ip` | ✅ 正常 | 108644 | 108577 | `loyalsoldier_direct`:108732, `quixotic_cn`:106328, `v2fly_cn`:8689 |
+| Direct | `Direct/ChinaIP` | `ip` | ✅ 正常 | 5402 | 5424 | `loyalsoldier_cncidr`:5424, `metacubex_cn_ip`:5424, `sukka_china_ip`:3864 |
 | Direct | `Direct/Private` | `non_ip` | ✅ 正常 | 132 | 132 | `loyalsoldier_private`:132, `v2fly_private`:132 |
 | Direct | `Direct/PrivateIP` | `ip` | ✅ 正常 | 28 | 28 | `metacubex_private_ip`:28, `acl4ssr_lan_ip`:13 |
 | Reject | `Reject/AdBlock` | `non_ip` | ✅ 正常 | 962 | 962 | `awavenue_ads`:984, `anti_ad_surge`:102453 |
