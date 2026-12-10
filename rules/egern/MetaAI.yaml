@@ -1,0 +1,18 @@
+# NAME: MetaAI
+# TYPE: non_ip
+# UPDATED: 2026-12-10 14:38:59 UTC
+# TOTAL: 11
+# SOURCES: v2fly_meta_ai, metacubex_meta_ai, custom
+domain_set:
+  - imagine.meta.com
+  - llama.meta.com
+  - meta-ai.meta.com
+domain_suffix_set:
+  - ai.meta.com
+  - aidemos.meta.com
+  - llama.com
+  - meta.ai
+  - metaaiusercontent.com
+  - metaaivm.com
+  - muse.ai
+  - vibes.ai

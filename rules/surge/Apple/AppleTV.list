@@ -1,0 +1,14 @@
+# NAME: Apple/AppleTV
+# TYPE: non_ip
+# UPDATED: 2026-12-10 14:38:59 UTC
+# TOTAL: 8
+# SOURCES: v2fly_apple_tv, quixotic_apple_tv
+
+DOMAIN,apple-tv-plus-press.apple.com
+DOMAIN,hls-amt.itunes.apple.com
+DOMAIN,hls.itunes.apple.com
+DOMAIN,np-edge.itunes.apple.com
+DOMAIN,play-edge.itunes.apple.com
+DOMAIN,tv.applemusic.com
+DOMAIN,uts-api.itunes.apple.com
+DOMAIN-SUFFIX,tv.apple.com

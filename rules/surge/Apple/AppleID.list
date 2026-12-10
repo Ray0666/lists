@@ -1,0 +1,13 @@
+# NAME: Apple/AppleID
+# TYPE: non_ip
+# UPDATED: 2026-12-10 14:38:59 UTC
+# TOTAL: 7
+# SOURCES: custom
+
+DOMAIN,account.apple.com
+DOMAIN,appleid.apple.com
+DOMAIN,appleid.cdn-apple.com
+DOMAIN,gsa.apple.com
+DOMAIN,idmsa.apple.com
+DOMAIN,iforgot.apple.com
+DOMAIN,setup.icloud.com

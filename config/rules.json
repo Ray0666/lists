@@ -1,0 +1,514 @@
+{
+  "global_defaults": {
+    "max_drop_ratio": 0.5,
+    "max_spike_ratio": 2.0,
+    "min_spike_abs": 40,
+    "outlier_spike_ratio": 2.5,
+    "outlier_spike_abs": 50,
+    "outlier_drop_ratio": 0.3,
+    "min_confirm_sources": 2,
+    "http_timeout_sec": 25,
+    "http_retries": 3,
+    "v2fly_tarball_url": "https://github.com/v2fly/domain-list-community/archive/refs/heads/master.tar.gz"
+  },
+  "rules": [
+    {
+      "name": "OpenAI",
+      "category": "AI",
+      "policy_hint": "OpenAI",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 5,
+      "max_rules": 250,
+      "sources": [
+        {"id": "v2fly_openai", "kind": "v2fly_dlc", "target": "openai", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "metacubex_openai", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.list", "lineage": "v2fly_dlc", "priority": 2},
+        {"id": "acl4ssr_openai", "kind": "url", "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/OpenAi.list", "lineage": "acl4ssr", "priority": 3}
+      ]
+    },
+    {
+      "name": "Anthropic",
+      "category": "AI",
+      "policy_hint": "Claude",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 3,
+      "max_rules": 150,
+      "sources": [
+        {"id": "v2fly_anthropic", "kind": "v2fly_dlc", "target": "anthropic", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "metacubex_anthropic", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/anthropic.list", "lineage": "v2fly_dlc", "priority": 2}
+      ]
+    },
+    {
+      "name": "Gemini",
+      "category": "AI",
+      "policy_hint": "Gemini",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 5,
+      "max_rules": 250,
+      "sources": [
+        {"id": "v2fly_gemini", "kind": "v2fly_dlc", "target": "google-gemini", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "metacubex_gemini", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.list", "lineage": "v2fly_dlc", "priority": 2}
+      ]
+    },
+    {
+      "name": "MetaAI",
+      "category": "AI",
+      "policy_hint": "Meta AI",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 3,
+      "max_rules": 100,
+      "sources": [
+        {"id": "v2fly_meta_ai", "kind": "v2fly_dlc", "target": "meta-ai", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "metacubex_meta_ai", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/meta-ai.list", "lineage": "v2fly_dlc", "optional": true, "priority": 2}
+      ],
+      "custom_file": "custom/MetaAI.txt"
+    },
+    {
+      "name": "Copilot",
+      "category": "AI",
+      "policy_hint": "Copilot",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 5,
+      "max_rules": 150,
+      "sources": [
+        {"id": "v2fly_github_copilot", "kind": "v2fly_dlc", "target": "github-copilot", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "metacubex_github_copilot", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github-copilot.list", "lineage": "v2fly_dlc", "optional": true, "priority": 2}
+      ],
+      "custom_file": "custom/Copilot.txt"
+    },
+    {
+      "name": "YouTube",
+      "category": "Media",
+      "policy_hint": "YouTube",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 20,
+      "max_rules": 500,
+      "sources": [
+        {"id": "v2fly_youtube", "kind": "v2fly_dlc", "target": "youtube", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "metacubex_youtube", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.list", "lineage": "v2fly_dlc", "priority": 2}
+      ]
+    },
+    {
+      "name": "Netflix",
+      "category": "Media",
+      "policy_hint": "Netflix",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 5,
+      "max_rules": 250,
+      "sources": [
+        {"id": "v2fly_netflix", "kind": "v2fly_dlc", "target": "netflix", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "metacubex_netflix", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.list", "lineage": "v2fly_dlc", "priority": 2},
+        {"id": "acl4ssr_netflix", "kind": "url", "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Netflix.list", "lineage": "acl4ssr", "priority": 3}
+      ]
+    },
+    {
+      "name": "Netflix_IP",
+      "category": "Media",
+      "policy_hint": "Netflix",
+      "rule_type": "ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 10,
+      "max_rules": 2000,
+      "sources": [
+        {"id": "metacubex_netflix_ip", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/netflix.list", "lineage": "metacubex_geoip", "priority": 1},
+        {"id": "loyalsoldier_netflix_ip", "kind": "url", "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/text/netflix.txt", "lineage": "loyalsoldier_geoip", "priority": 2}
+      ]
+    },
+    {
+      "name": "Spotify",
+      "category": "Media",
+      "policy_hint": "Spotify",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 5,
+      "max_rules": 200,
+      "sources": [
+        {"id": "v2fly_spotify", "kind": "v2fly_dlc", "target": "spotify", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "metacubex_spotify", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/spotify.list", "lineage": "v2fly_dlc", "priority": 2},
+        {"id": "acl4ssr_spotify", "kind": "url", "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Spotify.list", "lineage": "acl4ssr", "priority": 3}
+      ]
+    },
+    {
+      "name": "TikTok",
+      "category": "Media",
+      "policy_hint": "TikTok",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 10,
+      "max_rules": 200,
+      "sources": [
+        {"id": "v2fly_tiktok", "kind": "v2fly_dlc", "target": "tiktok", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "metacubex_tiktok", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tiktok.list", "lineage": "v2fly_dlc", "priority": 2}
+      ],
+      "custom_file": "custom/TikTok.txt",
+      "exclude_file": "exclude/TikTok.txt"
+    },
+    {
+      "name": "Telegram",
+      "category": "Social",
+      "policy_hint": "Telegram",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 5,
+      "max_rules": 150,
+      "sources": [
+        {"id": "v2fly_telegram", "kind": "v2fly_dlc", "target": "telegram", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "metacubex_telegram", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.list", "lineage": "v2fly_dlc", "priority": 2},
+        {"id": "sukka_telegram", "kind": "url", "url": "https://ruleset.skk.moe/List/non_ip/telegram.conf", "lineage": "sukka", "priority": 3},
+        {"id": "acl4ssr_telegram", "kind": "url", "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Telegram.list", "lineage": "acl4ssr", "priority": 4}
+      ]
+    },
+    {
+      "name": "Telegram_IP",
+      "category": "Social",
+      "policy_hint": "Telegram",
+      "rule_type": "ip",
+      "merge_strategy": "primary_cross_checked",
+      "min_rules": 5,
+      "max_rules": 120,
+      "sources": [
+        {"id": "telegram_official_cidr", "kind": "url", "url": "https://core.telegram.org/resources/cidr.txt", "lineage": "telegram_official", "priority": 1},
+        {"id": "metacubex_telegram_ip", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.list", "lineage": "metacubex_geoip", "priority": 2},
+        {"id": "loyalsoldier_telegram_ip", "kind": "url", "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/telegramcidr.txt", "lineage": "loyalsoldier_geoip", "priority": 3},
+        {"id": "sukka_telegram_ip", "kind": "url", "url": "https://ruleset.skk.moe/List/ip/telegram.conf", "lineage": "sukka", "priority": 4}
+      ]
+    },
+    {
+      "name": "Instagram",
+      "category": "Social",
+      "policy_hint": "Instagram",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 10,
+      "max_rules": 250,
+      "sources": [
+        {"id": "v2fly_instagram", "kind": "v2fly_dlc", "target": "instagram", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "metacubex_instagram", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/instagram.list", "lineage": "v2fly_dlc", "priority": 2}
+      ]
+    },
+    {
+      "name": "Facebook",
+      "category": "Social",
+      "policy_hint": "Facebook",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 50,
+      "max_rules": 1200,
+      "sources": [
+        {"id": "v2fly_facebook", "kind": "v2fly_dlc", "target": "facebook", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "metacubex_facebook", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/facebook.list", "lineage": "v2fly_dlc", "priority": 2}
+      ]
+    },
+    {
+      "name": "GitHub",
+      "category": "Dev",
+      "policy_hint": "GitHub",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 10,
+      "max_rules": 300,
+      "sources": [
+        {"id": "v2fly_github", "kind": "v2fly_dlc", "target": "github", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "metacubex_github", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.list", "lineage": "v2fly_dlc", "priority": 2}
+      ]
+    },
+    {
+      "name": "Google",
+      "category": "Tech",
+      "policy_hint": "Google",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 100,
+      "max_rules": 3500,
+      "sources": [
+        {"id": "v2fly_google", "kind": "v2fly_dlc", "target": "google", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "metacubex_google", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.list", "lineage": "v2fly_dlc", "priority": 2}
+      ]
+    },
+    {
+      "name": "GoogleFCM",
+      "category": "Tech",
+      "policy_hint": "Google FCM",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 3,
+      "max_rules": 100,
+      "sources": [
+        {"id": "v2fly_googlefcm", "kind": "v2fly_dlc", "target": "googlefcm", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "acl4ssr_googlefcm", "kind": "url", "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/GoogleFCM.list", "lineage": "acl4ssr", "priority": 2}
+      ],
+      "custom_file": "custom/GoogleFCM.txt"
+    },
+    {
+      "name": "GoogleFCM_IP",
+      "category": "Tech",
+      "policy_hint": "Google FCM",
+      "rule_type": "ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 3,
+      "max_rules": 100,
+      "sources": [
+        {"id": "acl4ssr_googlefcm_ip", "kind": "url", "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/GoogleFCM.list", "lineage": "acl4ssr", "priority": 1}
+      ]
+    },
+    {
+      "name": "Microsoft",
+      "category": "Tech",
+      "policy_hint": "Microsoft",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 100,
+      "max_rules": 3000,
+      "sources": [
+        {"id": "v2fly_microsoft", "kind": "v2fly_dlc", "target": "microsoft", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "metacubex_microsoft", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.list", "lineage": "v2fly_dlc", "priority": 2}
+      ]
+    },
+    {
+      "name": "Steam",
+      "category": "Gaming",
+      "policy_hint": "Steam",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 10,
+      "max_rules": 300,
+      "sources": [
+        {"id": "v2fly_steam", "kind": "v2fly_dlc", "target": "steam", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "metacubex_steam", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/steam.list", "lineage": "v2fly_dlc", "priority": 2}
+      ]
+    },
+    {
+      "name": "SteamCN",
+      "category": "Gaming",
+      "policy_hint": "DIRECT",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 3,
+      "max_rules": 200,
+      "sources": [
+        {"id": "v2fly_steam_cn", "kind": "v2fly_dlc", "target": "steam@cn", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "acl4ssr_steam_cn", "kind": "url", "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/SteamCN.list", "lineage": "acl4ssr", "priority": 2}
+      ]
+    },
+    {
+      "name": "PayPal",
+      "category": "Finance",
+      "policy_hint": "Paypal",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 20,
+      "max_rules": 600,
+      "sources": [
+        {"id": "v2fly_paypal", "kind": "v2fly_dlc", "target": "paypal", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "metacubex_paypal", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/paypal.list", "lineage": "v2fly_dlc", "priority": 2}
+      ]
+    },
+    {
+      "name": "Binance",
+      "category": "Finance",
+      "policy_hint": "币安",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 5,
+      "max_rules": 250,
+      "sources": [
+        {"id": "v2fly_binance", "kind": "v2fly_dlc", "target": "binance", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "metacubex_binance", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/binance.list", "lineage": "v2fly_dlc", "priority": 2}
+      ]
+    },
+    {
+      "name": "Apple/AppStore",
+      "category": "Apple",
+      "policy_hint": "Apple",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 5,
+      "max_rules": 250,
+      "sources": [
+        {"id": "v2fly_itunes", "kind": "v2fly_dlc", "target": "itunes", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "metacubex_itunes", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/itunes.list", "lineage": "v2fly_dlc", "optional": true, "priority": 2}
+      ],
+      "custom_file": "custom/Apple_AppStore.txt"
+    },
+    {
+      "name": "Apple/AppleMusic",
+      "category": "Apple",
+      "policy_hint": "Apple",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 3,
+      "max_rules": 150,
+      "sources": [
+        {"id": "v2fly_apple_music", "kind": "v2fly_dlc", "target": "apple-music", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "metacubex_apple_music", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-music.list", "lineage": "v2fly_dlc", "optional": true, "priority": 2}
+      ],
+      "custom_file": "custom/Apple_AppleMusic.txt"
+    },
+    {
+      "name": "Apple/iCloud",
+      "category": "Apple",
+      "policy_hint": "Apple",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 10,
+      "max_rules": 250,
+      "sources": [
+        {"id": "v2fly_icloud", "kind": "v2fly_dlc", "target": "icloud", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "metacubex_icloud", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/icloud.list", "lineage": "v2fly_dlc", "priority": 2},
+        {"id": "loyalsoldier_icloud", "kind": "url", "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/icloud.txt", "lineage": "v2fly_dlc", "priority": 3}
+      ]
+    },
+    {
+      "name": "Apple/iCloudPrivateRelay",
+      "category": "Apple",
+      "policy_hint": "Apple",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 2,
+      "max_rules": 60,
+      "sources": [
+        {"id": "v2fly_icloud_private_relay", "kind": "v2fly_dlc", "target": "icloudprivaterelay", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "metacubex_icloud_private_relay", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/icloudprivaterelay.list", "lineage": "v2fly_dlc", "optional": true, "priority": 2}
+      ],
+      "custom_file": "custom/Apple_iCloudPrivateRelay.txt"
+    },
+    {
+      "name": "Apple/AppleID",
+      "category": "Apple",
+      "policy_hint": "Apple",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 3,
+      "max_rules": 80,
+      "sources": [],
+      "custom_file": "custom/Apple_AppleID.txt"
+    },
+    {
+      "name": "Apple/AppleIntelligence",
+      "category": "Apple",
+      "policy_hint": "Apple",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 2,
+      "max_rules": 120,
+      "sources": [
+        {"id": "v2fly_apple_ai", "kind": "v2fly_dlc", "target": "apple-intelligence", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "sukka_apple_ai", "kind": "url", "url": "https://ruleset.skk.moe/List/non_ip/apple_intelligence.conf", "lineage": "sukka", "priority": 2}
+      ]
+    },
+    {
+      "name": "Apple/AppleTV",
+      "category": "Apple",
+      "policy_hint": "Apple",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 2,
+      "max_rules": 100,
+      "sources": [
+        {"id": "v2fly_apple_tv", "kind": "v2fly_dlc", "target": "apple-tvplus", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "quixotic_apple_tv", "kind": "url", "url": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/surge/apple-tv.list", "lineage": "quixotic", "priority": 2}
+      ]
+    },
+    {
+      "name": "Apple/AppleCN",
+      "category": "Apple",
+      "policy_hint": "DIRECT",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 20,
+      "max_rules": 800,
+      "sources": [
+        {"id": "v2fly_apple_cn", "kind": "v2fly_dlc", "target": "apple@cn", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "metacubex_apple_cn", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-cn.list", "lineage": "v2fly_dlc", "priority": 2},
+        {"id": "quixotic_apple_cn", "kind": "url", "url": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/surge/apple-cn.list", "lineage": "quixotic", "priority": 3}
+      ]
+    },
+    {
+      "name": "Apple/Apple",
+      "category": "Apple",
+      "policy_hint": "Apple",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 200,
+      "max_rules": 3500,
+      "sources": [
+        {"id": "v2fly_apple", "kind": "v2fly_dlc", "target": "apple", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "metacubex_apple", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.list", "lineage": "v2fly_dlc", "priority": 2}
+      ]
+    },
+    {
+      "name": "Direct/ChinaDomain",
+      "category": "Direct",
+      "policy_hint": "DIRECT",
+      "rule_type": "non_ip",
+      "merge_strategy": "primary_cross_checked",
+      "min_rules": 5000,
+      "max_rules": 200000,
+      "sources": [
+        {"id": "loyalsoldier_direct", "kind": "url", "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/direct.txt", "lineage": "loyalsoldier_direct", "priority": 1},
+        {"id": "quixotic_cn", "kind": "url", "url": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/surge/cn.list", "lineage": "quixotic", "priority": 2},
+        {"id": "v2fly_cn", "kind": "v2fly_dlc", "target": "cn", "lineage": "v2fly_dlc", "priority": 3}
+      ]
+    },
+    {
+      "name": "Direct/ChinaIP",
+      "category": "Direct",
+      "policy_hint": "DIRECT",
+      "rule_type": "ip",
+      "no_resolve": false,
+      "merge_strategy": "primary_cross_checked",
+      "min_rules": 1000,
+      "max_rules": 30000,
+      "sources": [
+        {"id": "loyalsoldier_cncidr", "kind": "url", "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/cncidr.txt", "lineage": "loyalsoldier_geoip", "priority": 1},
+        {"id": "metacubex_cn_ip", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.list", "lineage": "metacubex_geoip", "priority": 2},
+        {"id": "sukka_china_ip", "kind": "url", "url": "https://ruleset.skk.moe/List/ip/china_ip.conf", "lineage": "sukka", "priority": 3}
+      ]
+    },
+    {
+      "name": "Direct/Private",
+      "category": "Direct",
+      "policy_hint": "DIRECT",
+      "rule_type": "non_ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 10,
+      "max_rules": 500,
+      "sources": [
+        {"id": "loyalsoldier_private", "kind": "url", "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/private.txt", "lineage": "v2fly_dlc", "priority": 1},
+        {"id": "v2fly_private", "kind": "v2fly_dlc", "target": "private", "lineage": "v2fly_dlc", "priority": 2}
+      ]
+    },
+    {
+      "name": "Direct/PrivateIP",
+      "category": "Direct",
+      "policy_hint": "DIRECT",
+      "rule_type": "ip",
+      "merge_strategy": "consensus_union",
+      "min_rules": 5,
+      "max_rules": 100,
+      "sources": [
+        {"id": "metacubex_private_ip", "kind": "url", "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/private.list", "lineage": "metacubex_geoip", "priority": 1},
+        {"id": "acl4ssr_lan_ip", "kind": "url", "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/LocalAreaNetwork.list", "lineage": "acl4ssr", "priority": 2}
+      ]
+    },
+    {
+      "name": "Reject/AdBlock",
+      "category": "Reject",
+      "policy_hint": "REJECT",
+      "rule_type": "non_ip",
+      "merge_strategy": "primary_cross_checked",
+      "min_rules": 500,
+      "max_rules": 250000,
+      "sources": [
+        {"id": "awavenue_ads", "kind": "url", "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Surge-RULE-SET.list", "lineage": "awavenue", "priority": 1},
+        {"id": "anti_ad_surge", "kind": "url", "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge.txt", "lineage": "anti_ad", "priority": 2}
+      ]
+    }
+  ]
+}

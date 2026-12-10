@@ -1,0 +1,11 @@
+# Apple Music 核心域名
+DOMAIN,music.apple.com
+DOMAIN,amp-api.music.apple.com
+DOMAIN,api.music.apple.com
+DOMAIN,beta.music.apple.com
+DOMAIN,audio-ssl.itunes.apple.com
+DOMAIN,aod.itunes.apple.com
+DOMAIN,mvod.itunes.apple.com
+DOMAIN,streamingaudio.itunes.apple.com
+DOMAIN-SUFFIX,blobstore.apple.com
+DOMAIN-SUFFIX,music.apple.com

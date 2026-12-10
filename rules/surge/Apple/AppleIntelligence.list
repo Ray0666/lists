@@ -1,0 +1,12 @@
+# NAME: Apple/AppleIntelligence
+# TYPE: non_ip
+# UPDATED: 2026-12-10 14:38:59 UTC
+# TOTAL: 6
+# SOURCES: v2fly_apple_ai, sukka_apple_ai
+
+DOMAIN,apple-relay.apple.com
+DOMAIN,apple-relay.cloudflare.com
+DOMAIN,apple-relay.fastly-edge.com
+DOMAIN,apple-relay.mask.apple-dns.net
+DOMAIN,cp4.cloudflare.com
+DOMAIN,gspe1-ssl.ls.apple.com

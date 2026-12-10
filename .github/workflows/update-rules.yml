@@ -1,0 +1,95 @@
+name: Update Surge & Egern Rules
+
+on:
+  schedule:
+    # 每天北京时间 06:30 自动构建
+    - cron: "30 22 * * *"
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "仅构建指定规则（逗号分隔，留空则全量构建，如 Telegram,Apple/AppStore）"
+        required: false
+        default: ""
+      accept_anomaly:
+        description: "人工放行熔断的规则名（逗号分隔或 ALL，仅在你确认变动合理后使用）"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+# 定时与手动触发排队执行，避免两次构建同时改文件、同时 push
+concurrency:
+  group: update-rules
+  cancel-in-progress: false
+
+jobs:
+  build-rules:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install PyYAML for extra Egern YAML round-trip validation
+        run: pip install pyyaml
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Build & verify rulesets
+        id: build
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+          # 手动输入通过环境变量传入，不直接拼进 shell 脚本
+          INPUT_ONLY: ${{ github.event.inputs.only }}
+          INPUT_ACCEPT_ANOMALY: ${{ github.event.inputs.accept_anomaly }}
+        run: |
+          args=(--fail-on-frozen)
+          if [ -n "$INPUT_ONLY" ]; then
+            args+=(--only "$INPUT_ONLY")
+          fi
+          if [ -n "$INPUT_ACCEPT_ANOMALY" ]; then
+            args+=(--accept-anomaly "$INPUT_ACCEPT_ANOMALY")
+          fi
+          code=0
+          python -m scripts.build "${args[@]}" || code=$?
+          if [ "$code" -eq 2 ]; then
+            # 有规则集熔断：其余规则照常提交，最后一步再把本次运行标为失败（GitHub 会发邮件提醒）
+            echo "frozen=true" >> "$GITHUB_OUTPUT"
+          elif [ "$code" -ne 0 ]; then
+            exit "$code"
+          fi
+
+      - name: Commit and push updated rules
+        env:
+          FROZEN: ${{ steps.build.outputs.frozen }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rules/ state/baseline.json
+          # 只有规则或基线真的变了（或有熔断需要留档）才提交；REPORT.md 单独变化不提交
+          if git diff --cached --quiet && [ "$FROZEN" != "true" ]; then
+            echo "No rule changes detected."
+            exit 0
+          fi
+          git add REPORT.md
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+            exit 0
+          fi
+          git commit -m "chore(rules): auto update $(date -u +'%Y-%m-%d %H:%M UTC')"
+          # 构建期间你可能推了配置改动：先变基到最新再推，避免 non-fast-forward
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
+
+      - name: Fail when any ruleset tripped a circuit breaker
+        if: steps.build.outputs.frozen == 'true'
+        run: |
+          echo "::error::有规则集触发熔断，已保留上一版规则。查看 REPORT.md，确认变动合理后在 Run workflow 的 accept_anomaly 里填规则名手动放行。"
+          exit 1

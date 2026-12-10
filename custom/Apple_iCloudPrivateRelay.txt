@@ -1,0 +1,6 @@
+# iCloud Private Relay 核心域名
+DOMAIN,mask.icloud.com
+DOMAIN,mask-h2.icloud.com
+DOMAIN,mask-api.icloud.com
+DOMAIN,mask-canary.icloud.com
+DOMAIN,mask-t.apple-dns.net

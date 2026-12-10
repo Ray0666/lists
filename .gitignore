@@ -1,0 +1,11 @@
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+*.local.md
+custom/README.md
+exclude/README.md
+deploy/
+templates/

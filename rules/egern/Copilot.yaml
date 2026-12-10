@@ -1,0 +1,20 @@
+# NAME: Copilot
+# TYPE: non_ip
+# UPDATED: 2026-12-10 14:38:59 UTC
+# TOTAL: 13
+# SOURCES: v2fly_github_copilot, metacubex_github_copilot, custom
+domain_set:
+  - copilot-proxy.githubusercontent.com
+  - copilot-telemetry-service.githubusercontent.com
+  - copilot-telemetry.githubusercontent.com
+  - copilot-workspace.githubnext.com
+  - copilotprodattachments.blob.core.windows.net
+  - edgeservices.bing.com
+  - production-copilot-host-westus.webpubsub.azure.com
+  - sydney.bing.com
+domain_suffix_set:
+  - copilot-stg.com
+  - copilot.cloud.microsoft
+  - copilot.com
+  - copilot.microsoft.com
+  - githubcopilot.com

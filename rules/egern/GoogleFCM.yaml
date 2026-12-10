@@ -1,0 +1,29 @@
+# NAME: GoogleFCM
+# TYPE: non_ip
+# UPDATED: 2026-12-10 14:38:59 UTC
+# TOTAL: 23
+# SOURCES: v2fly_googlefcm, acl4ssr_googlefcm, custom
+domain_set:
+  - alt1-mtalk.google.com
+  - alt1.mobile-gtalk.l.google.com
+  - alt2-mtalk.google.com
+  - alt2.mobile-gtalk.l.google.com
+  - alt3-mtalk.google.com
+  - alt3.mobile-gtalk.l.google.com
+  - alt4-mtalk.google.com
+  - alt4.mobile-gtalk.l.google.com
+  - alt5-mtalk.google.com
+  - alt5.mobile-gtalk.l.google.com
+  - alt6-mtalk.google.com
+  - alt6.mobile-gtalk.l.google.com
+  - alt7-mtalk.google.com
+  - alt7.mobile-gtalk.l.google.com
+  - alt8-mtalk.google.com
+  - alt8.mobile-gtalk.l.google.com
+  - fcm.googleapis.com
+  - fcmregistrations.googleapis.com
+  - mobile-gtalk.l.google.com
+  - mtalk-dev.google.com
+  - mtalk-staging.google.com
+  - mtalk.google.com
+  - mtalk4.google.com

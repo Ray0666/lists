@@ -1,0 +1,9 @@
+# Copilot 核心域名（Microsoft Copilot + GitHub Copilot 补充）
+DOMAIN-SUFFIX,copilot.com
+DOMAIN-SUFFIX,copilot-stg.com
+DOMAIN-SUFFIX,copilot.microsoft.com
+DOMAIN-SUFFIX,copilot.cloud.microsoft
+DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN,copilot-proxy.githubusercontent.com
+DOMAIN,sydney.bing.com
+DOMAIN,edgeservices.bing.com

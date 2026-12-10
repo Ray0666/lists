@@ -1,0 +1,12 @@
+# NAME: Apple/iCloudPrivateRelay
+# TYPE: non_ip
+# UPDATED: 2026-12-10 14:38:59 UTC
+# TOTAL: 5
+# SOURCES: v2fly_icloud_private_relay, metacubex_icloud_private_relay, custom
+domain_set:
+  - mask-canary.icloud.com
+  - mask-t.apple-dns.net
+domain_suffix_set:
+  - mask-api.icloud.com
+  - mask-h2.icloud.com
+  - mask.icloud.com

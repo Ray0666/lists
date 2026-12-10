@@ -1,0 +1,43 @@
+# NAME: OpenAI
+# TYPE: non_ip
+# UPDATED: 2026-12-10 14:38:59 UTC
+# TOTAL: 35
+# SOURCES: v2fly_openai, metacubex_openai, acl4ssr_openai
+domain_set:
+  - browser-intake-datadoghq.com
+  - openai.qualtrics.com
+  - openaiassets.blob.core.windows.net
+  - openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+  - openaicom.imgix.net
+  - openaicomproductionae4b.blob.core.windows.net
+  - production-openaicom-storage.azureedge.net
+domain_suffix_set:
+  - auth0.com
+  - challenges.cloudflare.com
+  - chat.com
+  - chatgpt.com
+  - chatgpt.livekit.cloud
+  - chatgpt.site
+  - client-api.arkoselabs.com
+  - crixet.com
+  - events.statsigapi.net
+  - featuregates.org
+  - host.livekit.cloud
+  - identrust.com
+  - intercom.io
+  - intercomcdn.com
+  - oaistatic.com
+  - oaistatsig.com
+  - oaiusercontent.com
+  - openai.com
+  - openai.com.cdn.cloudflare.net
+  - openai.org
+  - openaiapi-site.azureedge.net
+  - openaimerge.com
+  - searchgpt.com
+  - sentry.io
+  - sora.com
+  - stripe.com
+  - turn.livekit.cloud
+domain_keyword_set:
+  - openai

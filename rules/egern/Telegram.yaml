@@ -1,0 +1,28 @@
+# NAME: Telegram
+# TYPE: non_ip
+# UPDATED: 2026-12-10 14:38:59 UTC
+# TOTAL: 22
+# SOURCES: v2fly_telegram, metacubex_telegram, sukka_telegram, acl4ssr_telegram
+domain_suffix_set:
+  - cdn-telegram.org
+  - comments.app
+  - contest.com
+  - fragment.com
+  - graph.org
+  - legra.ph
+  - quiz.directory
+  - t.me
+  - tdesktop.com
+  - telega.one
+  - telegra.ph
+  - telegram-cdn.org
+  - telegram.dog
+  - telegram.me
+  - telegram.org
+  - telegram.space
+  - telesco.pe
+  - tg.dev
+  - ton.org
+  - toncenter.com
+  - tx.me
+  - usercontent.dev

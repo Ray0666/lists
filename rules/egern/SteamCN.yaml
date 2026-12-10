@@ -1,0 +1,28 @@
+# NAME: SteamCN
+# TYPE: non_ip
+# UPDATED: 2026-12-10 14:38:59 UTC
+# TOTAL: 21
+# SOURCES: v2fly_steam_cn, acl4ssr_steam_cn
+domain_set:
+  - dl.steam.ksyna.com
+  - lv.queniujq.cn
+  - steampipe.steamcontent.tnkjmec.com
+  - xz.pphimalayanrt.com
+domain_suffix_set:
+  - client-update.queniuqe.com
+  - cm.steampowered.com
+  - csgo.com.cn
+  - csgo.wmsj.cn
+  - dl.steam.clngaa.com
+  - dota2.com.cn
+  - dota2.wmsj.cn
+  - gstore.val.manlaxy.com
+  - st.dl.bscstorage.net
+  - st.dl.eccdnx.com
+  - st.dl.pinyuncloud.com
+  - steamchina.com
+  - steamcontent.com
+  - steampowered.com.8686c.com
+  - steamstatic.com.8686c.com
+  - steamusercontent.com
+  - wmsjsteam.com

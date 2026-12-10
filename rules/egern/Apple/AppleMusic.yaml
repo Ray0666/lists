@@ -1,0 +1,23 @@
+# NAME: Apple/AppleMusic
+# TYPE: non_ip
+# UPDATED: 2026-12-10 14:38:59 UTC
+# TOTAL: 16
+# SOURCES: v2fly_apple_music, metacubex_apple_music, custom
+domain_set:
+  - aod.itunes.apple.com
+  - audio-ssl.itunes.apple.com
+  - mvod.itunes.apple.com
+  - streamingaudio.itunes.apple.com
+domain_suffix_set:
+  - applemusic.berlin
+  - applemusic.co
+  - applemusic.com
+  - applemusic.com.au
+  - applemusic.hamburg
+  - applemusic.wang
+  - applemusicconnect.com
+  - applemusicfestival.com
+  - blobstore.apple.com
+  - music.apple.com
+  - musickit.net
+  - wwwapplemusic.com

@@ -1,0 +1,7 @@
+# Meta AI 自定义/核心域名（可随时补充）
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,llama.com
+DOMAIN,ai.meta.com
+DOMAIN,imagine.meta.com
+DOMAIN,llama.meta.com
+DOMAIN,meta-ai.meta.com

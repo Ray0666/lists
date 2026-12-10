@@ -1,0 +1,2 @@
+# 统一 LF 换行：规则文件由 Linux CI 生成，Windows 本地构建也不会因换行符不同产生无意义改动
+* text=auto eol=lf

@@ -1,0 +1,52 @@
+# NAME: TikTok
+# TYPE: non_ip
+# UPDATED: 2026-12-10 14:38:59 UTC
+# TOTAL: 44
+# SOURCES: v2fly_tiktok, metacubex_tiktok, custom
+domain_set:
+  - p16-tiktokcdn-com.akamaized.net
+  - roovza-launches.appsflyersdk.com
+  - roovza.inapps.appsflyersdk.com
+  - roovza.launches.appsflyersdk.com
+  - roovza.skadsdk.appsflyersdk.com
+domain_suffix_set:
+  - bytedapm.com
+  - byteoversea.com
+  - ibytedtos.com
+  - ibyteimg.com
+  - isnssdk.com
+  - muscdn.com
+  - musical.ly
+  - sgpstatp.com
+  - tik-tokapi.com
+  - tiktok-minis.com
+  - tiktok-row.net
+  - tiktok.com
+  - tiktokcdn-eu.com
+  - tiktokcdn-us.com
+  - tiktokcdn-us.com.edgesuite.net
+  - tiktokcdn.com
+  - tiktokcdn.com.akamaized.net
+  - tiktokcdn.com.edgesuite.net
+  - tiktokd.net
+  - tiktokd.org
+  - tiktokeu-cdn.com
+  - tiktokglobalshopv.com
+  - tiktokminis.us
+  - tiktokrow-cdn.com
+  - tiktokshop.com
+  - tiktokstaticb.com
+  - tiktokv.com
+  - tiktokv.com.edgekey.net
+  - tiktokv.com.edgesuite.net
+  - tiktokv.eu
+  - tiktokv.us
+  - tiktokvapp.com
+  - tiktokw.eu
+  - tiktokw.us
+  - ttcdn-us.com
+  - ttlivecdn.com
+  - ttoverseaus.net
+  - ttwstatic.com
+domain_keyword_set:
+  - tiktok

@@ -1,0 +1,7 @@
+# 补充字节海外基础设施核心域名（v2fly/tiktok 不包含通用字节海外底座，在此精准补齐）
+DOMAIN-SUFFIX,byteoversea.com
+DOMAIN-SUFFIX,ibytedtos.com
+DOMAIN-SUFFIX,ibyteimg.com
+DOMAIN-SUFFIX,isnssdk.com
+DOMAIN-SUFFIX,sgpstatp.com
+DOMAIN-KEYWORD,tiktok

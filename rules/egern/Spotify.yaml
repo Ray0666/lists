@@ -1,0 +1,35 @@
+# NAME: Spotify
+# TYPE: non_ip
+# UPDATED: 2026-12-10 14:38:59 UTC
+# TOTAL: 27
+# SOURCES: v2fly_spotify, metacubex_spotify, acl4ssr_spotify
+domain_set:
+  - audio-ak-spotify-com.akamaized.net
+  - audio4-ak-spotify-com.akamaized.net
+  - cdn-spotify-experiments.conductrics.com
+  - heads-ak-spotify-com.akamaized.net
+  - heads4-ak-spotify-com.akamaized.net
+  - spotify.map.fastly.net
+  - spotify.map.fastlylb.net
+domain_suffix_set:
+  - byspotify.com
+  - lifeatspotify.com
+  - pscdn.co
+  - scdn.co
+  - spoti.fi
+  - spotify-everywhere.com
+  - spotify.com
+  - spotify.com.edgesuite.net
+  - spotify.design
+  - spotify.link
+  - spotifycdn.com
+  - spotifycdn.net
+  - spotifycharts.com
+  - spotifycodes.com
+  - spotifyforbrands.com
+  - spotifyforvendors.com
+  - spotifyjobs.com
+  - tospotify.com
+domain_keyword_set:
+  - "-spotify-"
+  - spotify.com

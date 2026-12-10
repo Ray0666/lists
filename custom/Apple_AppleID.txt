@@ -1,0 +1,8 @@
+# Apple ID 登录/验证核心域名
+DOMAIN,appleid.apple.com
+DOMAIN,appleid.cdn-apple.com
+DOMAIN,idmsa.apple.com
+DOMAIN,gsa.apple.com
+DOMAIN,iforgot.apple.com
+DOMAIN,account.apple.com
+DOMAIN,setup.icloud.com
