@@ -1,16 +1,18 @@
 # NAME: Telegram_IP
 # TYPE: ip
-# UPDATED: 2026-12-10 14:38:59 UTC
-# TOTAL: 11
-# SOURCES: telegram_official_cidr
+# UPDATED: 2026-12-11 03:54:50 UTC
+# TOTAL: 13
+# SOURCES: metacubex_telegram_ip, loyalsoldier_telegram_ip, sukka_telegram_ip, telegram_official_cidr
 
 IP-CIDR,149.154.160.0/20,no-resolve
 IP-CIDR,185.76.151.0/24,no-resolve
+IP-CIDR,194.221.250.50/32,no-resolve
 IP-CIDR,91.105.192.0/23,no-resolve
 IP-CIDR,91.108.16.0/21,no-resolve
 IP-CIDR,91.108.4.0/22,no-resolve
 IP-CIDR,91.108.56.0/22,no-resolve
 IP-CIDR,91.108.8.0/21,no-resolve
+IP-CIDR,95.161.64.0/20,no-resolve
 IP-CIDR6,2001:67c:4e8::/48,no-resolve
 IP-CIDR6,2001:b28:f23c::/47,no-resolve
 IP-CIDR6,2001:b28:f23f::/48,no-resolve

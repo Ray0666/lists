@@ -1,6 +1,0 @@
-# 从 TikTok 规则中排除可能误伤国内字节系（抖音/今日头条）的通用域名
-DOMAIN-SUFFIX,snssdk.com
-DOMAIN-SUFFIX,ipstatp.com
-DOMAIN-SUFFIX,marscode.com
-DOMAIN-SUFFIX,trae.ai
-DOMAIN,trae-api-sg.mchost.guru

@@ -1,0 +1,17 @@
+# NAME: WhatsApp
+# TYPE: non_ip
+# UPDATED: 2026-12-11 04:08:50 UTC
+# TOTAL: 11
+# SOURCES: v2fly_whatsapp, metacubex_whatsapp
+domain_suffix_set:
+  - wa.me
+  - whatsapp-plus.info
+  - whatsapp-plus.me
+  - whatsapp-plus.net
+  - whatsapp.cc
+  - whatsapp.com
+  - whatsapp.info
+  - whatsapp.net
+  - whatsapp.org
+  - whatsapp.tv
+  - whatsappbrand.com

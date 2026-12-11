@@ -618,10 +618,16 @@ class TestRenderersAndEndToEnd(unittest.TestCase):
         self.assertEqual(len(names), len(set(names)), "Duplicate rule names in config/rules.json")
 
         by_name = {r["name"]: r for r in rules}
-        # Telegram_IP must use official Telegram CIDR as primary and exclude ACL4SSR
-        tg_ip_sources = by_name["Telegram_IP"]["sources"]
-        self.assertEqual(tg_ip_sources[0]["url"], "https://core.telegram.org/resources/cidr.txt")
+        # Telegram_IP merges mainstream upstreams via consensus_union and excludes ACL4SSR
+        tg_ip_cfg = by_name["Telegram_IP"]
+        tg_ip_sources = tg_ip_cfg["sources"]
+        self.assertEqual(tg_ip_cfg["merge_strategy"], "consensus_union")
+        self.assertIn("https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.list", [s["url"] for s in tg_ip_sources])
         self.assertFalse(any("ACL4SSR" in s.get("url", "") for s in tg_ip_sources))
+        # TikTok relies on upstreams + custom without hardcoded exclude_file
+        self.assertNotIn("exclude_file", by_name["TikTok"])
+        self.assertFalse((ROOT_DIR / "exclude" / "TikTok.txt").exists())
+        self.assertIn("WhatsApp", by_name)
         # MetaAI must hook up v2fly live dataset; Emby and NodeSeek are intentionally omitted
         self.assertEqual(by_name["MetaAI"]["sources"][0]["target"], "meta-ai")
         self.assertNotIn("Emby", by_name)
