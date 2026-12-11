@@ -1,6 +1,6 @@
 # 分流规则自动构建报告
 
-- **构建时间**：`2026-12-11 04:08:50 UTC`
+- **构建时间**：`2026-12-11 23:35:56 UTC`
 - **规则总数**：`38`（正常写入 `38`，异常熔断保留旧版 `0`，含告警 `0`）
 
 ## 📊 全量规则构建明细
@@ -21,7 +21,7 @@
 | Social | `Telegram_IP` | `ip` | ✅ 正常 | 13 | 13 | `metacubex_telegram_ip`:12, `loyalsoldier_telegram_ip`:12, `sukka_telegram_ip`:14, `telegram_official_cidr`:14 |
 | Social | `Instagram` | `non_ip` | ✅ 正常 | 72 | 72 | `v2fly_instagram`:74, `metacubex_instagram`:74 |
 | Social | `Facebook` | `non_ip` | ✅ 正常 | 395 | 395 | `v2fly_facebook`:397, `metacubex_facebook`:397 |
-| Social | `WhatsApp` | `non_ip` | 🆕 首次生成 | 0 | 11 | `v2fly_whatsapp`:11, `metacubex_whatsapp`:11 |
+| Social | `WhatsApp` | `non_ip` | ✅ 正常 | 11 | 11 | `v2fly_whatsapp`:11, `metacubex_whatsapp`:11 |
 | Dev | `GitHub` | `non_ip` | ✅ 正常 | 60 | 60 | `v2fly_github`:66, `metacubex_github`:66 |
 | Tech | `Google` | `non_ip` | ✅ 正常 | 848 | 848 | `v2fly_google`:1124, `metacubex_google`:1079 |
 | Tech | `GoogleFCM` | `non_ip` | ✅ 正常 | 23 | 23 | `v2fly_googlefcm`:12, `acl4ssr_googlefcm`:18, `+custom` |
@@ -40,8 +40,8 @@
 | Apple | `Apple/AppleTV` | `non_ip` | ✅ 正常 | 8 | 8 | `v2fly_apple_tv`:8, `quixotic_apple_tv`:8 |
 | Apple | `Apple/AppleCN` | `non_ip` | ✅ 正常 | 252 | 252 | `v2fly_apple_cn`:302, `metacubex_apple_cn`:165, `quixotic_apple_cn`:169 |
 | Apple | `Apple/Apple` | `non_ip` | ✅ 正常 | 1426 | 1426 | `v2fly_apple`:1706, `metacubex_apple`:1671 |
-| Direct | `Direct/ChinaDomain` | `non_ip` | ✅ 正常 | 108577 | 108577 | `loyalsoldier_direct`:108732, `quixotic_cn`:106328, `v2fly_cn`:8689 |
-| Direct | `Direct/ChinaIP` | `ip` | ✅ 正常 | 5424 | 5424 | `loyalsoldier_cncidr`:5424, `metacubex_cn_ip`:5424, `sukka_china_ip`:3864 |
+| Direct | `Direct/ChinaDomain` | `non_ip` | ✅ 正常 | 108577 | 108526 | `loyalsoldier_direct`:108681, `quixotic_cn`:106259, `v2fly_cn`:8689 |
+| Direct | `Direct/ChinaIP` | `ip` | ✅ 正常 | 5424 | 5431 | `loyalsoldier_cncidr`:5431, `metacubex_cn_ip`:5424, `sukka_china_ip`:3863 |
 | Direct | `Direct/Private` | `non_ip` | ✅ 正常 | 132 | 132 | `loyalsoldier_private`:132, `v2fly_private`:132 |
 | Direct | `Direct/PrivateIP` | `ip` | ✅ 正常 | 28 | 28 | `metacubex_private_ip`:28, `acl4ssr_lan_ip`:13 |
-| Reject | `Reject/AdBlock` | `non_ip` | ✅ 正常 | 962 | 962 | `awavenue_ads`:984, `anti_ad_surge`:102453 |
+| Reject | `Reject/AdBlock` | `non_ip` | ✅ 正常 | 962 | 962 | `awavenue_ads`:984, `anti_ad_surge`:103529 |
