@@ -1,6 +1,6 @@
 # 分流规则自动构建报告
 
-- **构建时间**：`2026-12-12 23:29:57 UTC`
+- **构建时间**：`2026-12-13 23:28:43 UTC`
 - **规则总数**：`38`（正常写入 `38`，异常熔断保留旧版 `0`，含告警 `0`）
 
 ## 📊 全量规则构建明细
@@ -9,7 +9,7 @@
 | :--- | :--- | :---: | :--- | :---: | :---: | :--- |
 | AI | `OpenAI` | `non_ip` | ✅ 正常 | 35 | 35 | `v2fly_openai`:28, `metacubex_openai`:28, `acl4ssr_openai`:17 |
 | AI | `Anthropic` | `non_ip` | ✅ 正常 | 21 | 21 | `v2fly_anthropic`:21, `metacubex_anthropic`:21 |
-| AI | `Gemini` | `non_ip` | ✅ 正常 | 50 | 57 | `v2fly_gemini`:57, `metacubex_gemini`:57 |
+| AI | `Gemini` | `non_ip` | ✅ 正常 | 57 | 57 | `v2fly_gemini`:57, `metacubex_gemini`:57 |
 | AI | `MetaAI` | `non_ip` | ✅ 正常 | 11 | 11 | `v2fly_meta_ai`:8, `metacubex_meta_ai`:8, `+custom` |
 | AI | `Copilot` | `non_ip` | ✅ 正常 | 13 | 13 | `v2fly_github_copilot`:7, `metacubex_github_copilot`:7, `+custom` |
 | Media | `YouTube` | `non_ip` | ✅ 正常 | 177 | 177 | `v2fly_youtube`:178, `metacubex_youtube`:178 |
@@ -40,7 +40,7 @@
 | Apple | `Apple/AppleTV` | `non_ip` | ✅ 正常 | 8 | 8 | `v2fly_apple_tv`:8, `quixotic_apple_tv`:8 |
 | Apple | `Apple/AppleCN` | `non_ip` | ✅ 正常 | 252 | 252 | `v2fly_apple_cn`:302, `metacubex_apple_cn`:165, `quixotic_apple_cn`:169 |
 | Apple | `Apple/Apple` | `non_ip` | ✅ 正常 | 1426 | 1426 | `v2fly_apple`:1706, `metacubex_apple`:1671 |
-| Direct | `Direct/ChinaDomain` | `non_ip` | ✅ 正常 | 108526 | 108490 | `loyalsoldier_direct`:108645, `quixotic_cn`:106208, `v2fly_cn`:8689 |
+| Direct | `Direct/ChinaDomain` | `non_ip` | ✅ 正常 | 108490 | 108452 | `loyalsoldier_direct`:108607, `quixotic_cn`:106172, `v2fly_cn`:8689 |
 | Direct | `Direct/ChinaIP` | `ip` | ✅ 正常 | 5431 | 5431 | `loyalsoldier_cncidr`:5431, `metacubex_cn_ip`:5431, `sukka_china_ip`:3863 |
 | Direct | `Direct/Private` | `non_ip` | ✅ 正常 | 132 | 132 | `loyalsoldier_private`:132, `v2fly_private`:132 |
 | Direct | `Direct/PrivateIP` | `ip` | ✅ 正常 | 28 | 28 | `metacubex_private_ip`:28, `acl4ssr_lan_ip`:13 |

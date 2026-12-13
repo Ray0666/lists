@@ -96,13 +96,13 @@
       "updated_at": "2026-12-10 14:38:59 UTC"
     },
     "Direct/ChinaDomain": {
-      "count": 108490,
+      "count": 108452,
       "source_counts": {
-        "loyalsoldier_direct": 108490,
-        "quixotic_cn": 106208,
+        "loyalsoldier_direct": 108452,
+        "quixotic_cn": 106172,
         "v2fly_cn": 6364
       },
-      "updated_at": "2026-12-12 23:29:57 UTC"
+      "updated_at": "2026-12-13 23:28:43 UTC"
     },
     "Direct/ChinaIP": {
       "count": 5431,
@@ -312,5 +312,5 @@
       "updated_at": "2026-12-10 14:38:59 UTC"
     }
   },
-  "updated_at": "2026-12-12 23:29:57 UTC"
+  "updated_at": "2026-12-13 23:28:43 UTC"
 }
