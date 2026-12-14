@@ -1,7 +1,7 @@
 # NAME: Gemini
 # TYPE: non_ip
-# UPDATED: 2026-12-12 23:29:57 UTC
-# TOTAL: 57
+# UPDATED: 2026-12-14 23:45:01 UTC
+# TOTAL: 58
 # SOURCES: v2fly_gemini, metacubex_gemini
 domain_set:
   - ai.google.dev
@@ -40,6 +40,7 @@ domain_suffix_set:
   - deepmind.google
   - flow.google
   - flow.google.com
+  - g.ai
   - geller-pa.googleapis.com
   - gemini.google
   - gemini.google.com

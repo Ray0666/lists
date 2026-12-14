@@ -99,7 +99,7 @@
       "count": 108452,
       "source_counts": {
         "loyalsoldier_direct": 108452,
-        "quixotic_cn": 106172,
+        "quixotic_cn": 106134,
         "v2fly_cn": 6364
       },
       "updated_at": "2026-12-13 23:28:43 UTC"
@@ -138,12 +138,12 @@
       "updated_at": "2026-12-10 14:38:59 UTC"
     },
     "Gemini": {
-      "count": 57,
+      "count": 58,
       "source_counts": {
         "metacubex_gemini": 57,
-        "v2fly_gemini": 57
+        "v2fly_gemini": 58
       },
-      "updated_at": "2026-12-12 23:29:57 UTC"
+      "updated_at": "2026-12-14 23:45:01 UTC"
     },
     "GitHub": {
       "count": 60,
@@ -154,12 +154,12 @@
       "updated_at": "2026-12-10 14:38:59 UTC"
     },
     "Google": {
-      "count": 848,
+      "count": 849,
       "source_counts": {
         "metacubex_google": 848,
-        "v2fly_google": 848
+        "v2fly_google": 849
       },
-      "updated_at": "2026-12-10 14:38:59 UTC"
+      "updated_at": "2026-12-14 23:45:01 UTC"
     },
     "GoogleFCM": {
       "count": 23,
@@ -237,7 +237,7 @@
     "Reject/AdBlock": {
       "count": 962,
       "source_counts": {
-        "anti_ad_surge": 103526,
+        "anti_ad_surge": 101918,
         "awavenue_ads": 962
       },
       "updated_at": "2026-12-10 14:38:59 UTC"
@@ -312,5 +312,5 @@
       "updated_at": "2026-12-10 14:38:59 UTC"
     }
   },
-  "updated_at": "2026-12-13 23:28:43 UTC"
+  "updated_at": "2026-12-14 23:45:01 UTC"
 }
