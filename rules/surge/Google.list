@@ -1,7 +1,7 @@
 # NAME: Google
 # TYPE: non_ip
-# UPDATED: 2026-12-14 23:45:01 UTC
-# TOTAL: 849
+# UPDATED: 2026-12-15 23:48:35 UTC
+# TOTAL: 851
 # SOURCES: v2fly_google, metacubex_google
 
 DOMAIN,apps5.oingo.com
@@ -199,6 +199,7 @@ DOMAIN-SUFFIX,docs.new
 DOMAIN-SUFFIX,doubleclick-cn.net
 DOMAIN-SUFFIX,doubleclick.cn
 DOMAIN-SUFFIX,doubleclick.com
+DOMAIN-SUFFIX,doubleclick.ne.jp
 DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,episodic.com
 DOMAIN-SUFFIX,fastlane.ci
@@ -687,6 +688,7 @@ DOMAIN-SUFFIX,xn--qcka1pmc
 DOMAIN-SUFFIX,xplr.co
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,youtube
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube.ae
 DOMAIN-SUFFIX,youtube.al

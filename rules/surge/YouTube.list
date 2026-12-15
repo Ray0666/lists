@@ -1,7 +1,7 @@
 # NAME: YouTube
 # TYPE: non_ip
-# UPDATED: 2026-12-10 14:38:59 UTC
-# TOTAL: 177
+# UPDATED: 2026-12-15 23:48:35 UTC
+# TOTAL: 178
 # SOURCES: v2fly_youtube, metacubex_youtube
 
 DOMAIN,yt3.googleusercontent.com
@@ -12,6 +12,7 @@ DOMAIN-SUFFIX,wide-youtube.l.google.com
 DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,youtube
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube-ui.l.google.com
 DOMAIN-SUFFIX,youtube.ae

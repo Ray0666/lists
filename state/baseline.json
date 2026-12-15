@@ -96,20 +96,20 @@
       "updated_at": "2026-12-10 14:38:59 UTC"
     },
     "Direct/ChinaDomain": {
-      "count": 108452,
+      "count": 108408,
       "source_counts": {
-        "loyalsoldier_direct": 108452,
-        "quixotic_cn": 106134,
-        "v2fly_cn": 6364
+        "loyalsoldier_direct": 108408,
+        "quixotic_cn": 106091,
+        "v2fly_cn": 6363
       },
-      "updated_at": "2026-12-13 23:28:43 UTC"
+      "updated_at": "2026-12-15 23:48:35 UTC"
     },
     "Direct/ChinaIP": {
       "count": 5431,
       "source_counts": {
         "loyalsoldier_cncidr": 5431,
         "metacubex_cn_ip": 5431,
-        "sukka_china_ip": 3863
+        "sukka_china_ip": 3864
       },
       "updated_at": "2026-12-11 23:35:56 UTC"
     },
@@ -140,7 +140,7 @@
     "Gemini": {
       "count": 58,
       "source_counts": {
-        "metacubex_gemini": 57,
+        "metacubex_gemini": 58,
         "v2fly_gemini": 58
       },
       "updated_at": "2026-12-14 23:45:01 UTC"
@@ -154,12 +154,12 @@
       "updated_at": "2026-12-10 14:38:59 UTC"
     },
     "Google": {
-      "count": 849,
+      "count": 851,
       "source_counts": {
-        "metacubex_google": 848,
-        "v2fly_google": 849
+        "metacubex_google": 851,
+        "v2fly_google": 851
       },
-      "updated_at": "2026-12-14 23:45:01 UTC"
+      "updated_at": "2026-12-15 23:48:35 UTC"
     },
     "GoogleFCM": {
       "count": 23,
@@ -304,13 +304,13 @@
       "updated_at": "2026-12-11 04:08:50 UTC"
     },
     "YouTube": {
-      "count": 177,
+      "count": 178,
       "source_counts": {
-        "metacubex_youtube": 177,
-        "v2fly_youtube": 177
+        "metacubex_youtube": 178,
+        "v2fly_youtube": 178
       },
-      "updated_at": "2026-12-10 14:38:59 UTC"
+      "updated_at": "2026-12-15 23:48:35 UTC"
     }
   },
-  "updated_at": "2026-12-14 23:45:01 UTC"
+  "updated_at": "2026-12-15 23:48:35 UTC"
 }

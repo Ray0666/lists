@@ -1,6 +1,6 @@
 # 分流规则自动构建报告
 
-- **构建时间**：`2026-12-14 23:45:01 UTC`
+- **构建时间**：`2026-12-15 23:48:35 UTC`
 - **规则总数**：`38`（正常写入 `38`，异常熔断保留旧版 `0`，含告警 `0`）
 
 ## 📊 全量规则构建明细
@@ -9,10 +9,10 @@
 | :--- | :--- | :---: | :--- | :---: | :---: | :--- |
 | AI | `OpenAI` | `non_ip` | ✅ 正常 | 35 | 35 | `v2fly_openai`:28, `metacubex_openai`:28, `acl4ssr_openai`:17 |
 | AI | `Anthropic` | `non_ip` | ✅ 正常 | 21 | 21 | `v2fly_anthropic`:21, `metacubex_anthropic`:21 |
-| AI | `Gemini` | `non_ip` | ✅ 正常 | 57 | 58 | `v2fly_gemini`:58, `metacubex_gemini`:57 |
+| AI | `Gemini` | `non_ip` | ✅ 正常 | 58 | 58 | `v2fly_gemini`:58, `metacubex_gemini`:58 |
 | AI | `MetaAI` | `non_ip` | ✅ 正常 | 11 | 11 | `v2fly_meta_ai`:8, `metacubex_meta_ai`:8, `+custom` |
 | AI | `Copilot` | `non_ip` | ✅ 正常 | 13 | 13 | `v2fly_github_copilot`:7, `metacubex_github_copilot`:7, `+custom` |
-| Media | `YouTube` | `non_ip` | ✅ 正常 | 177 | 177 | `v2fly_youtube`:178, `metacubex_youtube`:178 |
+| Media | `YouTube` | `non_ip` | ✅ 正常 | 177 | 178 | `v2fly_youtube`:179, `metacubex_youtube`:179 |
 | Media | `Netflix` | `non_ip` | ✅ 正常 | 27 | 27 | `v2fly_netflix`:24, `metacubex_netflix`:24, `acl4ssr_netflix`:22 |
 | Media | `Netflix_IP` | `ip` | ✅ 正常 | 122 | 122 | `metacubex_netflix_ip`:122, `loyalsoldier_netflix_ip`:122 |
 | Media | `Spotify` | `non_ip` | ✅ 正常 | 27 | 27 | `v2fly_spotify`:28, `metacubex_spotify`:28, `acl4ssr_spotify`:8 |
@@ -23,7 +23,7 @@
 | Social | `Facebook` | `non_ip` | ✅ 正常 | 395 | 395 | `v2fly_facebook`:397, `metacubex_facebook`:397 |
 | Social | `WhatsApp` | `non_ip` | ✅ 正常 | 11 | 11 | `v2fly_whatsapp`:11, `metacubex_whatsapp`:11 |
 | Dev | `GitHub` | `non_ip` | ✅ 正常 | 60 | 60 | `v2fly_github`:66, `metacubex_github`:66 |
-| Tech | `Google` | `non_ip` | ✅ 正常 | 848 | 849 | `v2fly_google`:1132, `metacubex_google`:1085 |
+| Tech | `Google` | `non_ip` | ✅ 正常 | 849 | 851 | `v2fly_google`:1134, `metacubex_google`:1088 |
 | Tech | `GoogleFCM` | `non_ip` | ✅ 正常 | 23 | 23 | `v2fly_googlefcm`:12, `acl4ssr_googlefcm`:18, `+custom` |
 | Tech | `GoogleFCM_IP` | `ip` | ✅ 正常 | 26 | 26 | `acl4ssr_googlefcm_ip`:26 |
 | Tech | `Microsoft` | `non_ip` | ✅ 正常 | 644 | 644 | `v2fly_microsoft`:765, `metacubex_microsoft`:758 |
@@ -40,8 +40,8 @@
 | Apple | `Apple/AppleTV` | `non_ip` | ✅ 正常 | 8 | 8 | `v2fly_apple_tv`:8, `quixotic_apple_tv`:8 |
 | Apple | `Apple/AppleCN` | `non_ip` | ✅ 正常 | 252 | 252 | `v2fly_apple_cn`:302, `metacubex_apple_cn`:165, `quixotic_apple_cn`:169 |
 | Apple | `Apple/Apple` | `non_ip` | ✅ 正常 | 1426 | 1426 | `v2fly_apple`:1706, `metacubex_apple`:1671 |
-| Direct | `Direct/ChinaDomain` | `non_ip` | ✅ 正常 | 108452 | 108452 | `loyalsoldier_direct`:108607, `quixotic_cn`:106134, `v2fly_cn`:8689 |
-| Direct | `Direct/ChinaIP` | `ip` | ✅ 正常 | 5431 | 5431 | `loyalsoldier_cncidr`:5431, `metacubex_cn_ip`:5431, `sukka_china_ip`:3863 |
+| Direct | `Direct/ChinaDomain` | `non_ip` | ✅ 正常 | 108452 | 108408 | `loyalsoldier_direct`:108563, `quixotic_cn`:106091, `v2fly_cn`:8687 |
+| Direct | `Direct/ChinaIP` | `ip` | ✅ 正常 | 5431 | 5431 | `loyalsoldier_cncidr`:5431, `metacubex_cn_ip`:5431, `sukka_china_ip`:3864 |
 | Direct | `Direct/Private` | `non_ip` | ✅ 正常 | 132 | 132 | `loyalsoldier_private`:132, `v2fly_private`:132 |
 | Direct | `Direct/PrivateIP` | `ip` | ✅ 正常 | 28 | 28 | `metacubex_private_ip`:28, `acl4ssr_lan_ip`:13 |
 | Reject | `Reject/AdBlock` | `non_ip` | ✅ 正常 | 962 | 962 | `awavenue_ads`:984, `anti_ad_surge`:101921 |
