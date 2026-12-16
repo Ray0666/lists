@@ -96,20 +96,20 @@
       "updated_at": "2026-12-10 14:38:59 UTC"
     },
     "Direct/ChinaDomain": {
-      "count": 108408,
+      "count": 108497,
       "source_counts": {
-        "loyalsoldier_direct": 108408,
+        "loyalsoldier_direct": 108497,
         "quixotic_cn": 106091,
-        "v2fly_cn": 6363
+        "v2fly_cn": 6366
       },
-      "updated_at": "2026-12-15 23:48:35 UTC"
+      "updated_at": "2026-12-16 23:01:45 UTC"
     },
     "Direct/ChinaIP": {
       "count": 5431,
       "source_counts": {
         "loyalsoldier_cncidr": 5431,
         "metacubex_cn_ip": 5431,
-        "sukka_china_ip": 3864
+        "sukka_china_ip": 3855
       },
       "updated_at": "2026-12-11 23:35:56 UTC"
     },
@@ -218,13 +218,13 @@
       "updated_at": "2026-12-10 15:20:01 UTC"
     },
     "OpenAI": {
-      "count": 35,
+      "count": 36,
       "source_counts": {
         "acl4ssr_openai": 17,
-        "metacubex_openai": 28,
-        "v2fly_openai": 28
+        "metacubex_openai": 29,
+        "v2fly_openai": 29
       },
-      "updated_at": "2026-12-10 14:38:59 UTC"
+      "updated_at": "2026-12-16 23:01:45 UTC"
     },
     "PayPal": {
       "count": 245,
@@ -312,5 +312,5 @@
       "updated_at": "2026-12-15 23:48:35 UTC"
     }
   },
-  "updated_at": "2026-12-15 23:48:35 UTC"
+  "updated_at": "2026-12-16 23:01:45 UTC"
 }

@@ -1,7 +1,7 @@
 # NAME: OpenAI
 # TYPE: non_ip
-# UPDATED: 2026-12-10 14:38:59 UTC
-# TOTAL: 35
+# UPDATED: 2026-12-16 23:01:45 UTC
+# TOTAL: 36
 # SOURCES: v2fly_openai, metacubex_openai, acl4ssr_openai
 
 DOMAIN,browser-intake-datadoghq.com
@@ -32,6 +32,7 @@ DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
+DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sentry.io
