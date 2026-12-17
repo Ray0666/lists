@@ -1,9 +1,10 @@
 # NAME: Apple/AppleCN
 # TYPE: non_ip
-# UPDATED: 2026-12-10 14:38:59 UTC
-# TOTAL: 252
+# UPDATED: 2026-12-17 22:59:57 UTC
+# TOTAL: 253
 # SOURCES: v2fly_apple_cn, metacubex_apple_cn, quixotic_apple_cn
 domain_set:
+  - amp-api-edge.media.apple.com
   - amp-api.podcasts.apple.com
   - appleintelligencefeedback.care.apple.com
   - cdn-cn.apple-mapkit.com

@@ -25,13 +25,13 @@
       "updated_at": "2026-12-10 14:38:59 UTC"
     },
     "Apple/AppleCN": {
-      "count": 252,
+      "count": 253,
       "source_counts": {
         "metacubex_apple_cn": 165,
         "quixotic_apple_cn": 169,
-        "v2fly_apple_cn": 302
+        "v2fly_apple_cn": 304
       },
-      "updated_at": "2026-12-10 14:38:59 UTC"
+      "updated_at": "2026-12-17 22:59:57 UTC"
     },
     "Apple/AppleID": {
       "count": 7,
@@ -47,12 +47,12 @@
       "updated_at": "2026-12-10 14:38:59 UTC"
     },
     "Apple/AppleMusic": {
-      "count": 16,
+      "count": 17,
       "source_counts": {
         "metacubex_apple_music": 11,
-        "v2fly_apple_music": 11
+        "v2fly_apple_music": 12
       },
-      "updated_at": "2026-12-10 14:38:59 UTC"
+      "updated_at": "2026-12-17 22:59:57 UTC"
     },
     "Apple/AppleTV": {
       "count": 8,
@@ -96,22 +96,22 @@
       "updated_at": "2026-12-10 14:38:59 UTC"
     },
     "Direct/ChinaDomain": {
-      "count": 108497,
+      "count": 108284,
       "source_counts": {
-        "loyalsoldier_direct": 108497,
-        "quixotic_cn": 106091,
+        "loyalsoldier_direct": 108284,
+        "quixotic_cn": 106223,
         "v2fly_cn": 6366
       },
-      "updated_at": "2026-12-16 23:01:45 UTC"
+      "updated_at": "2026-12-17 22:59:57 UTC"
     },
     "Direct/ChinaIP": {
-      "count": 5431,
+      "count": 5427,
       "source_counts": {
-        "loyalsoldier_cncidr": 5431,
-        "metacubex_cn_ip": 5431,
-        "sukka_china_ip": 3855
+        "loyalsoldier_cncidr": 5427,
+        "metacubex_cn_ip": 5427,
+        "sukka_china_ip": 3854
       },
-      "updated_at": "2026-12-11 23:35:56 UTC"
+      "updated_at": "2026-12-17 22:59:57 UTC"
     },
     "Direct/Private": {
       "count": 132,
@@ -237,7 +237,7 @@
     "Reject/AdBlock": {
       "count": 962,
       "source_counts": {
-        "anti_ad_surge": 101918,
+        "anti_ad_surge": 102722,
         "awavenue_ads": 962
       },
       "updated_at": "2026-12-10 14:38:59 UTC"
@@ -312,5 +312,5 @@
       "updated_at": "2026-12-15 23:48:35 UTC"
     }
   },
-  "updated_at": "2026-12-16 23:01:45 UTC"
+  "updated_at": "2026-12-17 22:59:57 UTC"
 }
