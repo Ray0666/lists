@@ -49,7 +49,7 @@
     "Apple/AppleMusic": {
       "count": 17,
       "source_counts": {
-        "metacubex_apple_music": 11,
+        "metacubex_apple_music": 12,
         "v2fly_apple_music": 12
       },
       "updated_at": "2026-12-17 22:59:57 UTC"
@@ -96,20 +96,20 @@
       "updated_at": "2026-12-10 14:38:59 UTC"
     },
     "Direct/ChinaDomain": {
-      "count": 108284,
+      "count": 108256,
       "source_counts": {
-        "loyalsoldier_direct": 108284,
-        "quixotic_cn": 106223,
+        "loyalsoldier_direct": 108256,
+        "quixotic_cn": 106191,
         "v2fly_cn": 6366
       },
-      "updated_at": "2026-12-17 22:59:57 UTC"
+      "updated_at": "2026-12-18 23:02:04 UTC"
     },
     "Direct/ChinaIP": {
       "count": 5427,
       "source_counts": {
         "loyalsoldier_cncidr": 5427,
         "metacubex_cn_ip": 5427,
-        "sukka_china_ip": 3854
+        "sukka_china_ip": 3856
       },
       "updated_at": "2026-12-17 22:59:57 UTC"
     },
@@ -312,5 +312,5 @@
       "updated_at": "2026-12-15 23:48:35 UTC"
     }
   },
-  "updated_at": "2026-12-17 22:59:57 UTC"
+  "updated_at": "2026-12-18 23:02:04 UTC"
 }
