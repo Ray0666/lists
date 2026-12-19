@@ -1,7 +1,7 @@
 # NAME: Direct/ChinaDomain
 # TYPE: non_ip
-# UPDATED: 2026-12-18 23:02:04 UTC
-# TOTAL: 108256
+# UPDATED: 2026-12-19 22:57:44 UTC
+# TOTAL: 108257
 # SOURCES: loyalsoldier_direct
 domain_set:
   - api.blipsandchitz.me
@@ -33054,6 +33054,7 @@ domain_suffix_set:
   - flash8.net
   - flash8f.com
   - flashcat.cloud
+  - flashduty.com
   - flashgame163.com
   - flashgene.com
   - flashkrypton.com

@@ -1,7 +1,7 @@
 # NAME: Direct/ChinaDomain
 # TYPE: non_ip
-# UPDATED: 2026-12-18 23:02:04 UTC
-# TOTAL: 108256
+# UPDATED: 2026-12-19 22:57:44 UTC
+# TOTAL: 108257
 # SOURCES: loyalsoldier_direct
 
 DOMAIN,api.blipsandchitz.me
@@ -33053,6 +33053,7 @@ DOMAIN-SUFFIX,flaredup.com
 DOMAIN-SUFFIX,flash8.net
 DOMAIN-SUFFIX,flash8f.com
 DOMAIN-SUFFIX,flashcat.cloud
+DOMAIN-SUFFIX,flashduty.com
 DOMAIN-SUFFIX,flashgame163.com
 DOMAIN-SUFFIX,flashgene.com
 DOMAIN-SUFFIX,flashkrypton.com

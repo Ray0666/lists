@@ -96,13 +96,13 @@
       "updated_at": "2026-12-10 14:38:59 UTC"
     },
     "Direct/ChinaDomain": {
-      "count": 108256,
+      "count": 108257,
       "source_counts": {
-        "loyalsoldier_direct": 108256,
-        "quixotic_cn": 106191,
-        "v2fly_cn": 6366
+        "loyalsoldier_direct": 108257,
+        "quixotic_cn": 106163,
+        "v2fly_cn": 6368
       },
-      "updated_at": "2026-12-18 23:02:04 UTC"
+      "updated_at": "2026-12-19 22:57:44 UTC"
     },
     "Direct/ChinaIP": {
       "count": 5427,
@@ -237,7 +237,7 @@
     "Reject/AdBlock": {
       "count": 962,
       "source_counts": {
-        "anti_ad_surge": 102722,
+        "anti_ad_surge": 103602,
         "awavenue_ads": 962
       },
       "updated_at": "2026-12-10 14:38:59 UTC"
@@ -312,5 +312,5 @@
       "updated_at": "2026-12-15 23:48:35 UTC"
     }
   },
-  "updated_at": "2026-12-18 23:02:04 UTC"
+  "updated_at": "2026-12-19 22:57:44 UTC"
 }
