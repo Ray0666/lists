@@ -96,20 +96,20 @@
       "updated_at": "2026-12-10 14:38:59 UTC"
     },
     "Direct/ChinaDomain": {
-      "count": 108257,
+      "count": 108164,
       "source_counts": {
-        "loyalsoldier_direct": 108257,
-        "quixotic_cn": 106163,
-        "v2fly_cn": 6368
+        "loyalsoldier_direct": 108164,
+        "quixotic_cn": 106077,
+        "v2fly_cn": 6370
       },
-      "updated_at": "2026-12-19 22:57:44 UTC"
+      "updated_at": "2026-12-20 23:12:42 UTC"
     },
     "Direct/ChinaIP": {
       "count": 5427,
       "source_counts": {
         "loyalsoldier_cncidr": 5427,
         "metacubex_cn_ip": 5427,
-        "sukka_china_ip": 3856
+        "sukka_china_ip": 3855
       },
       "updated_at": "2026-12-17 22:59:57 UTC"
     },
@@ -312,5 +312,5 @@
       "updated_at": "2026-12-15 23:48:35 UTC"
     }
   },
-  "updated_at": "2026-12-19 22:57:44 UTC"
+  "updated_at": "2026-12-20 23:12:42 UTC"
 }
