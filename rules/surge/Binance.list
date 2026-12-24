@@ -1,7 +1,7 @@
 # NAME: Binance
 # TYPE: non_ip
-# UPDATED: 2026-12-10 14:38:59 UTC
-# TOTAL: 45
+# UPDATED: 2026-12-24 23:13:45 UTC
+# TOTAL: 46
 # SOURCES: v2fly_binance, metacubex_binance
 
 DOMAIN,zftksc.cdn-settings.appsflyersdk.com
@@ -19,6 +19,7 @@ DOMAIN-SUFFIX,binance.us
 DOMAIN-SUFFIX,binance.vision
 DOMAIN-SUFFIX,binanceapi.com
 DOMAIN-SUFFIX,binancecnt.com
+DOMAIN-SUFFIX,binancefuture.com
 DOMAIN-SUFFIX,binanceru.net
 DOMAIN-SUFFIX,binancezh.be
 DOMAIN-SUFFIX,binancezh.biz

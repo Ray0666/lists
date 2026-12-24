@@ -1,7 +1,7 @@
 # NAME: Microsoft
 # TYPE: non_ip
-# UPDATED: 2026-12-10 14:38:59 UTC
-# TOTAL: 644
+# UPDATED: 2026-12-24 23:13:45 UTC
+# TOTAL: 641
 # SOURCES: v2fly_microsoft, metacubex_microsoft
 domain_set:
   - aurora-customization-usw2.lithium.com
@@ -495,14 +495,12 @@ domain_suffix_set:
   - office365tw.com
   - officeplus.cn
   - officewebapps.cn
-  - onedrive
   - onedrive.co
   - onedrive.co.uk
   - onedrive.com
   - onedrive.eu
   - onedrive.net
   - onedrive.org
-  - onedriveupdater
   - onenote.com
   - onenote.net
   - onestore.ms
@@ -562,7 +560,6 @@ domain_suffix_set:
   - sovcloud-usercontent.cn
   - sovcloud.cn
   - spo-msedge.net
-  - spoprod-a.akamaihd.net
   - sprinklesapp.com
   - sqlserveronlinux.com
   - staffhub.ms

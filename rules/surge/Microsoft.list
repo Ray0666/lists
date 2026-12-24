@@ -1,7 +1,7 @@
 # NAME: Microsoft
 # TYPE: non_ip
-# UPDATED: 2026-12-10 14:38:59 UTC
-# TOTAL: 644
+# UPDATED: 2026-12-24 23:13:45 UTC
+# TOTAL: 641
 # SOURCES: v2fly_microsoft, metacubex_microsoft
 
 DOMAIN,aurora-customization-usw2.lithium.com
@@ -494,14 +494,12 @@ DOMAIN-SUFFIX,office365love.com
 DOMAIN-SUFFIX,office365tw.com
 DOMAIN-SUFFIX,officeplus.cn
 DOMAIN-SUFFIX,officewebapps.cn
-DOMAIN-SUFFIX,onedrive
 DOMAIN-SUFFIX,onedrive.co
 DOMAIN-SUFFIX,onedrive.co.uk
 DOMAIN-SUFFIX,onedrive.com
 DOMAIN-SUFFIX,onedrive.eu
 DOMAIN-SUFFIX,onedrive.net
 DOMAIN-SUFFIX,onedrive.org
-DOMAIN-SUFFIX,onedriveupdater
 DOMAIN-SUFFIX,onenote.com
 DOMAIN-SUFFIX,onenote.net
 DOMAIN-SUFFIX,onestore.ms
@@ -561,7 +559,6 @@ DOMAIN-SUFFIX,sovcloud-static.cn
 DOMAIN-SUFFIX,sovcloud-usercontent.cn
 DOMAIN-SUFFIX,sovcloud.cn
 DOMAIN-SUFFIX,spo-msedge.net
-DOMAIN-SUFFIX,spoprod-a.akamaihd.net
 DOMAIN-SUFFIX,sprinklesapp.com
 DOMAIN-SUFFIX,sqlserveronlinux.com
 DOMAIN-SUFFIX,staffhub.ms

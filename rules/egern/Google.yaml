@@ -1,7 +1,7 @@
 # NAME: Google
 # TYPE: non_ip
-# UPDATED: 2026-12-15 23:48:35 UTC
-# TOTAL: 851
+# UPDATED: 2026-12-24 23:13:45 UTC
+# TOTAL: 852
 # SOURCES: v2fly_google, metacubex_google
 domain_set:
   - apps5.oingo.com
@@ -44,6 +44,7 @@ domain_suffix_set:
   - adwords-community.com
   - adwords.com
   - adwordsexpress.com
+  - ai.dev
   - ai.studio
   - android
   - android.com
