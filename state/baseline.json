@@ -82,7 +82,7 @@
     "Binance": {
       "count": 46,
       "source_counts": {
-        "metacubex_binance": 45,
+        "metacubex_binance": 46,
         "v2fly_binance": 46
       },
       "updated_at": "2026-12-24 23:13:45 UTC"
@@ -99,8 +99,8 @@
       "count": 108056,
       "source_counts": {
         "loyalsoldier_direct": 108056,
-        "quixotic_cn": 106043,
-        "v2fly_cn": 6370
+        "quixotic_cn": 105982,
+        "v2fly_cn": 6372
       },
       "updated_at": "2026-12-24 23:13:45 UTC"
     },
@@ -109,7 +109,7 @@
       "source_counts": {
         "loyalsoldier_cncidr": 5404,
         "metacubex_cn_ip": 5404,
-        "sukka_china_ip": 3862
+        "sukka_china_ip": 3865
       },
       "updated_at": "2026-12-24 23:13:45 UTC"
     },
@@ -140,10 +140,10 @@
     "Gemini": {
       "count": 61,
       "source_counts": {
-        "metacubex_gemini": 58,
+        "metacubex_gemini": 61,
         "v2fly_gemini": 61
       },
-      "updated_at": "2026-12-24 23:13:45 UTC"
+      "updated_at": "2026-12-25 23:04:53 UTC"
     },
     "GitHub": {
       "count": 60,
@@ -156,7 +156,7 @@
     "Google": {
       "count": 852,
       "source_counts": {
-        "metacubex_google": 851,
+        "metacubex_google": 852,
         "v2fly_google": 852
       },
       "updated_at": "2026-12-24 23:13:45 UTC"
@@ -312,5 +312,5 @@
       "updated_at": "2026-12-15 23:48:35 UTC"
     }
   },
-  "updated_at": "2026-12-24 23:13:45 UTC"
+  "updated_at": "2026-12-25 23:04:53 UTC"
 }

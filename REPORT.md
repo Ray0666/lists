@@ -1,6 +1,6 @@
 # 分流规则自动构建报告
 
-- **构建时间**：`2026-12-24 23:13:45 UTC`
+- **构建时间**：`2026-12-25 23:04:53 UTC`
 - **规则总数**：`38`（正常写入 `38`，异常熔断保留旧版 `0`，含告警 `0`）
 
 ## 📊 全量规则构建明细
@@ -9,7 +9,7 @@
 | :--- | :--- | :---: | :--- | :---: | :---: | :--- |
 | AI | `OpenAI` | `non_ip` | ✅ 正常 | 36 | 36 | `v2fly_openai`:29, `metacubex_openai`:29, `acl4ssr_openai`:17 |
 | AI | `Anthropic` | `non_ip` | ✅ 正常 | 21 | 21 | `v2fly_anthropic`:21, `metacubex_anthropic`:21 |
-| AI | `Gemini` | `non_ip` | ✅ 正常 | 58 | 61 | `v2fly_gemini`:61, `metacubex_gemini`:58 |
+| AI | `Gemini` | `non_ip` | ✅ 正常 | 61 | 61 | `v2fly_gemini`:61, `metacubex_gemini`:61 |
 | AI | `MetaAI` | `non_ip` | ✅ 正常 | 11 | 11 | `v2fly_meta_ai`:8, `metacubex_meta_ai`:8, `+custom` |
 | AI | `Copilot` | `non_ip` | ✅ 正常 | 13 | 13 | `v2fly_github_copilot`:7, `metacubex_github_copilot`:7, `+custom` |
 | Media | `YouTube` | `non_ip` | ✅ 正常 | 178 | 178 | `v2fly_youtube`:179, `metacubex_youtube`:179 |
@@ -23,14 +23,14 @@
 | Social | `Facebook` | `non_ip` | ✅ 正常 | 395 | 395 | `v2fly_facebook`:397, `metacubex_facebook`:397 |
 | Social | `WhatsApp` | `non_ip` | ✅ 正常 | 11 | 11 | `v2fly_whatsapp`:11, `metacubex_whatsapp`:11 |
 | Dev | `GitHub` | `non_ip` | ✅ 正常 | 60 | 60 | `v2fly_github`:66, `metacubex_github`:64 |
-| Tech | `Google` | `non_ip` | ✅ 正常 | 851 | 852 | `v2fly_google`:1137, `metacubex_google`:968 |
+| Tech | `Google` | `non_ip` | ✅ 正常 | 852 | 852 | `v2fly_google`:1137, `metacubex_google`:969 |
 | Tech | `GoogleFCM` | `non_ip` | ✅ 正常 | 23 | 23 | `v2fly_googlefcm`:12, `acl4ssr_googlefcm`:18, `+custom` |
 | Tech | `GoogleFCM_IP` | `ip` | ✅ 正常 | 26 | 26 | `acl4ssr_googlefcm_ip`:26 |
-| Tech | `Microsoft` | `non_ip` | ✅ 正常 | 644 | 641 | `v2fly_microsoft`:765, `metacubex_microsoft`:713 |
+| Tech | `Microsoft` | `non_ip` | ✅ 正常 | 641 | 641 | `v2fly_microsoft`:765, `metacubex_microsoft`:713 |
 | Gaming | `Steam` | `non_ip` | ✅ 正常 | 60 | 60 | `v2fly_steam`:61, `metacubex_steam`:61 |
 | Gaming | `SteamCN` | `non_ip` | ✅ 正常 | 21 | 21 | `v2fly_steam_cn`:17, `acl4ssr_steam_cn`:17 |
 | Finance | `PayPal` | `non_ip` | ✅ 正常 | 245 | 245 | `v2fly_paypal`:245, `metacubex_paypal`:245 |
-| Finance | `Binance` | `non_ip` | ✅ 正常 | 45 | 46 | `v2fly_binance`:46, `metacubex_binance`:45 |
+| Finance | `Binance` | `non_ip` | ✅ 正常 | 46 | 46 | `v2fly_binance`:46, `metacubex_binance`:46 |
 | Apple | `Apple/AppStore` | `non_ip` | ✅ 正常 | 60 | 60 | `v2fly_itunes`:102, `metacubex_itunes`:102, `+custom` |
 | Apple | `Apple/AppleMusic` | `non_ip` | ✅ 正常 | 17 | 17 | `v2fly_apple_music`:19, `metacubex_apple_music`:19, `+custom` |
 | Apple | `Apple/iCloud` | `non_ip` | ✅ 正常 | 53 | 53 | `v2fly_icloud`:56, `metacubex_icloud`:53, `loyalsoldier_icloud`:53 |
@@ -40,8 +40,8 @@
 | Apple | `Apple/AppleTV` | `non_ip` | ✅ 正常 | 8 | 8 | `v2fly_apple_tv`:8, `quixotic_apple_tv`:8 |
 | Apple | `Apple/AppleCN` | `non_ip` | ✅ 正常 | 253 | 253 | `v2fly_apple_cn`:304, `metacubex_apple_cn`:165, `quixotic_apple_cn`:169 |
 | Apple | `Apple/Apple` | `non_ip` | ✅ 正常 | 1426 | 1426 | `v2fly_apple`:1708, `metacubex_apple`:1668 |
-| Direct | `Direct/ChinaDomain` | `non_ip` | ✅ 正常 | 108118 | 108056 | `loyalsoldier_direct`:108094, `quixotic_cn`:106043, `v2fly_cn`:8699 |
-| Direct | `Direct/ChinaIP` | `ip` | ✅ 正常 | 5427 | 5404 | `loyalsoldier_cncidr`:5404, `metacubex_cn_ip`:5404, `sukka_china_ip`:3862 |
+| Direct | `Direct/ChinaDomain` | `non_ip` | ✅ 正常 | 108056 | 108056 | `loyalsoldier_direct`:108094, `quixotic_cn`:105982, `v2fly_cn`:8701 |
+| Direct | `Direct/ChinaIP` | `ip` | ✅ 正常 | 5404 | 5404 | `loyalsoldier_cncidr`:5404, `metacubex_cn_ip`:5404, `sukka_china_ip`:3865 |
 | Direct | `Direct/Private` | `non_ip` | ✅ 正常 | 132 | 132 | `loyalsoldier_private`:132, `v2fly_private`:132 |
 | Direct | `Direct/PrivateIP` | `ip` | ✅ 正常 | 28 | 28 | `metacubex_private_ip`:28, `acl4ssr_lan_ip`:13 |
 | Reject | `Reject/AdBlock` | `non_ip` | ✅ 正常 | 962 | 962 | `awavenue_ads`:984, `anti_ad_surge`:104581 |
