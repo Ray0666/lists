@@ -1,7 +1,7 @@
 # NAME: Gemini
 # TYPE: non_ip
-# UPDATED: 2026-12-28 23:11:08 UTC
-# TOTAL: 63
+# UPDATED: 2026-12-29 23:02:02 UTC
+# TOTAL: 64
 # SOURCES: v2fly_gemini, metacubex_gemini
 domain_set:
   - aicode.clients.google.com
@@ -55,6 +55,7 @@ domain_suffix_set:
   - gemini.gstatic.com
   - gemma.ai
   - generativeai.google
+  - google.ai
   - jules.google
   - jules.google.com
   - labs.google

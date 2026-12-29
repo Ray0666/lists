@@ -1,7 +1,7 @@
 # NAME: Microsoft
 # TYPE: non_ip
-# UPDATED: 2026-12-24 23:13:45 UTC
-# TOTAL: 641
+# UPDATED: 2026-12-29 23:02:02 UTC
+# TOTAL: 644
 # SOURCES: v2fly_microsoft, metacubex_microsoft
 domain_set:
   - aurora-customization-usw2.lithium.com
@@ -111,6 +111,7 @@ domain_suffix_set:
   - azurecosmosdb.net
   - azurecr-test.cn
   - azurecr.cn
+  - azurecr.io
   - azuredatabricks.net
   - azuredevopslaunch.com
   - azuredigitaltwin.com
@@ -260,6 +261,7 @@ domain_suffix_set:
   - imaginecup.pl
   - ingads.com
   - insiderdevtour.com
+  - int-azure-api.net
   - internetexplorer.co
   - internetexplorer.com
   - intunewiki.com
@@ -608,6 +610,7 @@ domain_suffix_set:
   - what-fan.net
   - windows
   - windows-int.net
+  - windows-ppe.net
   - windows.com
   - windows.net
   - windows.nl

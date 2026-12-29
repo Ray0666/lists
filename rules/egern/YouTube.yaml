@@ -1,22 +1,25 @@
 # NAME: YouTube
 # TYPE: non_ip
-# UPDATED: 2026-12-28 23:11:08 UTC
+# UPDATED: 2026-12-29 23:02:02 UTC
 # TOTAL: 193
 # SOURCES: v2fly_youtube, metacubex_youtube
 domain_set:
   - jnn-pa.googleapis.com
+  - wide-youtube.l.google.com
+  - youtube-ui.l.google.com
+  - youtube.googleapis.com
+  - youtubeembeddedplayer.googleapis.com
+  - youtubei.googleapis.com
   - yt3.googleusercontent.com
 domain_suffix_set:
   - ggpht.cn
   - ggpht.com
   - googlevideo.com
-  - wide-youtube.l.google.com
   - withyoutube.com
   - youtu.be
   - youtube
   - youtube-3rd-party.com
   - youtube-nocookie.com
-  - youtube-ui.l.google.com
   - youtube.ae
   - youtube.al
   - youtube.am
@@ -120,7 +123,6 @@ domain_suffix_set:
   - youtube.fi
   - youtube.fr
   - youtube.ge
-  - youtube.googleapis.com
   - youtube.gr
   - youtube.gt
   - youtube.hk
@@ -182,7 +184,6 @@ domain_suffix_set:
   - youtube.vn
   - youtubebrandcast.com
   - youtubeeducation.com
-  - youtubeembeddedplayer.googleapis.com
   - youtubefanfest.com
   - youtubegaming.com
   - youtubego.co.id
@@ -191,7 +192,6 @@ domain_suffix_set:
   - youtubego.com.br
   - youtubego.id
   - youtubego.in
-  - youtubei.googleapis.com
   - youtubekids.com
   - youtubemobilesupport.com
   - youtubemusic.com

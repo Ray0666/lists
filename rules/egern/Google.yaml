@@ -1,7 +1,7 @@
 # NAME: Google
 # TYPE: non_ip
-# UPDATED: 2026-12-28 23:11:08 UTC
-# TOTAL: 866
+# UPDATED: 2026-12-29 23:02:02 UTC
+# TOTAL: 867
 # SOURCES: v2fly_google, metacubex_google
 domain_set:
   - apps5.oingo.com
@@ -271,6 +271,7 @@ domain_suffix_set:
   - google-syndication.com
   - google.ad
   - google.ae
+  - google.ai
   - google.al
   - google.am
   - google.as

@@ -1,7 +1,7 @@
 # NAME: Google
 # TYPE: non_ip
-# UPDATED: 2026-12-28 23:11:08 UTC
-# TOTAL: 866
+# UPDATED: 2026-12-29 23:02:02 UTC
+# TOTAL: 867
 # SOURCES: v2fly_google, metacubex_google
 
 DOMAIN,apps5.oingo.com
@@ -270,6 +270,7 @@ DOMAIN-SUFFIX,google-analytics.com
 DOMAIN-SUFFIX,google-syndication.com
 DOMAIN-SUFFIX,google.ad
 DOMAIN-SUFFIX,google.ae
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,google.al
 DOMAIN-SUFFIX,google.am
 DOMAIN-SUFFIX,google.as
