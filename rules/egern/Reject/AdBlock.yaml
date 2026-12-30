@@ -1,7 +1,7 @@
 # NAME: Reject/AdBlock
 # TYPE: non_ip
-# UPDATED: 2026-12-28 23:11:08 UTC
-# TOTAL: 978
+# UPDATED: 2026-12-30 23:37:05 UTC
+# TOTAL: 989
 # SOURCES: awavenue_ads
 domain_set:
   - 1500020991.vodplayer.wxamedia.com
@@ -282,6 +282,7 @@ domain_set:
   - bid.shanghailingye.cn
   - bj-td-menta-01-callback.advlion.com
   - bj.ad.track.66mobi.com
+  - bjuser.jpush.cn
   - books-analytics-events.apple.com
   - boost-cmp.hismarttv.com
   - bootpreload.uve.weibo.com
@@ -316,6 +317,8 @@ domain_set:
   - cdn.iads.unitychina.cn
   - cdn.liftoff-creatives.io
   - cdn.ynuf.aliapp.org
+  - ce3e75d5-ipv6.jpush.cn
+  - ce3e75d5.jpush.cn
   - cfg.imtt.qq.com
   - chat1.jd.com
   - cheka.biz.weibo.com
@@ -342,6 +345,7 @@ domain_set:
   - conf.hpplay.cn
   - config.chsmarttv.com
   - config.inmobi.com
+  - config.jpush.cn
   - cpc-service-square.aiclk.com
   - cpro.baidustatic.com
   - crash2.zhihu.com
@@ -468,6 +472,7 @@ domain_set:
   - ifs.tanx.com
   - ii.gdt.qq.com
   - im-x.jd.com
+  - im64.jpush.cn
   - image-ad.sm.cn
   - image.hpplay.cn
   - images.outbrainimg.com
@@ -491,8 +496,6 @@ domain_set:
   - ixav-cse.avlyun.com
   - iyfbodn.com
   - janapi.jd.com
-  - jiguang.cn
-  - jpush.cn
   - jpush.html5.qq.com
   - jpush.io
   - jswebcollects.kugou.com
@@ -708,6 +711,7 @@ domain_set:
   - rtb.adxsenmeng.com
   - rtb.voiceads.cn
   - s.amazon-adsystem.com
+  - s.jpush.cn
   - s1.cdn-sg.advlion.com
   - s8t.teads.tv
   - saad.ms.zhangyue.net
@@ -765,6 +769,7 @@ domain_set:
   - shihuo.log.shihuocdn.cn
   - shouji.sogou.com
   - sigmob.com
+  - sis-ipv6.jpush.cn
   - skdisplay.jd.com
   - sl.hpplay.cn
   - slb-p2p.vcloud.ks-live.com
@@ -775,6 +780,8 @@ domain_set:
   - sngmta.qq.com
   - snowflake.qq.com
   - ssapi.anythinktech.com
+  - ssp-sdk-api.jiguang.cn
+  - ssp-sdk-status.jiguang.cn
   - ssp.cloooud.com
   - staging-notify.sec.miui.com
   - stat.dongqiudi.com
@@ -783,6 +790,8 @@ domain_set:
   - static.ads-twitter.com
   - statichf.shihuocdn.cn
   - statics.woozooo.com
+  - stats-ipv6.jpush.cn
+  - stats.jpush.cn
   - stats.wp.com
   - statsigapi.net
   - stg-data.ads.heytapmobi.com
@@ -855,6 +864,7 @@ domain_set:
   - tracking-adnet.vivo.com.cn
   - tracking.miui.com
   - tracking.rus.miui.com
+  - tsis.jpush.cn
   - tstatic.66mobi.com
   - tuiguang.meitu.com
   - tvapp.hpplay.cn
@@ -888,6 +898,7 @@ domain_set:
   - upgrade-update.hismarttv.com
   - uranus.jd.com
   - us.l.qq.com
+  - user.jpush.cn
   - usr-api.aiclk.com
   - utoken.umeng.com
   - v.110route.cn
