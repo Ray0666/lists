@@ -1,6 +1,6 @@
 # 分流规则自动构建报告
 
-- **构建时间**：`2026-12-30 23:37:05 UTC`
+- **构建时间**：`2026-12-31 23:06:23 UTC`
 - **规则总数**：`38`（正常写入 `38`，异常熔断保留旧版 `0`，含告警 `0`）
 
 ## 📊 全量规则构建明细
@@ -23,7 +23,7 @@
 | Social | `Facebook` | `non_ip` | ✅ 正常 | 395 | 395 | `v2fly_facebook`:397, `metacubex_facebook`:397 |
 | Social | `WhatsApp` | `non_ip` | ✅ 正常 | 11 | 11 | `v2fly_whatsapp`:11, `metacubex_whatsapp`:11 |
 | Dev | `GitHub` | `non_ip` | ✅ 正常 | 40 | 40 | `v2fly_github`:46, `metacubex_github`:44 |
-| Tech | `Google` | `non_ip` | ✅ 正常 | 867 | 869 | `v2fly_google`:1157, `metacubex_google`:984 |
+| Tech | `Google` | `non_ip` | ✅ 正常 | 869 | 869 | `v2fly_google`:1157, `metacubex_google`:986 |
 | Tech | `GoogleFCM` | `non_ip` | ✅ 正常 | 23 | 23 | `v2fly_googlefcm`:12, `acl4ssr_googlefcm`:18, `+custom` |
 | Tech | `GoogleFCM_IP` | `ip` | ✅ 正常 | 26 | 26 | `acl4ssr_googlefcm_ip`:26 |
 | Tech | `Microsoft` | `non_ip` | ✅ 正常 | 644 | 644 | `v2fly_microsoft`:746, `metacubex_microsoft`:714 |
@@ -40,8 +40,8 @@
 | Apple | `Apple/AppleTV` | `non_ip` | ✅ 正常 | 8 | 8 | `v2fly_apple_tv`:8, `quixotic_apple_tv`:8 |
 | Apple | `Apple/AppleCN` | `non_ip` | ✅ 正常 | 254 | 254 | `v2fly_apple_cn`:305, `metacubex_apple_cn`:165, `quixotic_apple_cn`:169 |
 | Apple | `Apple/Apple` | `non_ip` | ✅ 正常 | 1426 | 1426 | `v2fly_apple`:1709, `metacubex_apple`:1669 |
-| Direct | `Direct/ChinaDomain` | `non_ip` | ✅ 正常 | 108071 | 108071 | `loyalsoldier_direct`:108564, `quixotic_cn`:105983, `v2fly_cn`:8736 |
-| Direct | `Direct/ChinaIP` | `ip` | ✅ 正常 | 5404 | 5404 | `loyalsoldier_cncidr`:5404, `metacubex_cn_ip`:5404, `sukka_china_ip`:3860 |
+| Direct | `Direct/ChinaDomain` | `non_ip` | ✅ 正常 | 108071 | 108118 | `loyalsoldier_direct`:108611, `quixotic_cn`:105983, `v2fly_cn`:8884 |
+| Direct | `Direct/ChinaIP` | `ip` | ✅ 正常 | 5404 | 5407 | `loyalsoldier_cncidr`:5407, `metacubex_cn_ip`:5407, `sukka_china_ip`:3859 |
 | Direct | `Direct/Private` | `non_ip` | ✅ 正常 | 132 | 132 | `loyalsoldier_private`:132, `v2fly_private`:132 |
 | Direct | `Direct/PrivateIP` | `ip` | ✅ 正常 | 28 | 28 | `metacubex_private_ip`:28, `acl4ssr_lan_ip`:13 |
-| Reject | `Reject/AdBlock` | `non_ip` | ✅ 正常 | 978 | 989 | `awavenue_ads`:1029, `anti_ad_surge`:107233 |
+| Reject | `Reject/AdBlock` | `non_ip` | ✅ 正常 | 989 | 989 | `awavenue_ads`:1029, `anti_ad_surge`:107233 |
